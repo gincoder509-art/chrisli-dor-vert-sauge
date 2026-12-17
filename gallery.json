@@ -1,0 +1,146 @@
+[
+  {
+    "src": "assets/gallery/01-gato-anivese.webp",
+    "category": "gato",
+    "alt": "Ti gato anivèsè ak bouji koulè pastel",
+    "width": 410,
+    "height": 410,
+    "illustrative": true
+  },
+  {
+    "src": "assets/gallery/02-tranch-gato-vaniy.webp",
+    "category": "gato",
+    "alt": "Tranch gato vaniy ak krèm",
+    "width": 410,
+    "height": 410,
+    "illustrative": true
+  },
+  {
+    "src": "assets/gallery/03-gato-chokola.webp",
+    "category": "gato",
+    "alt": "Gato chokola ak moso chokola",
+    "width": 410,
+    "height": 410,
+    "illustrative": true
+  },
+  {
+    "src": "assets/gallery/04-gato-bannann.webp",
+    "category": "gato",
+    "alt": "Tranch gato bannann",
+    "width": 410,
+    "height": 410,
+    "illustrative": true
+  },
+  {
+    "src": "assets/gallery/05-pen-kay.webp",
+    "category": "pen",
+    "alt": "Gwo pen atizanal",
+    "width": 410,
+    "height": 410,
+    "illustrative": true
+  },
+  {
+    "src": "assets/gallery/06-ti-pen-mou.webp",
+    "category": "pen",
+    "alt": "Ti pen mou sou twal vèt",
+    "width": 410,
+    "height": 410,
+    "illustrative": true
+  },
+  {
+    "src": "assets/gallery/07-kwasan.webp",
+    "category": "pen",
+    "alt": "Kwasan dore an gwo plan",
+    "width": 410,
+    "height": 410,
+    "illustrative": true
+  },
+  {
+    "src": "assets/gallery/08-biskwit-pistach.webp",
+    "category": "patisri",
+    "alt": "Biskwit ak pistach",
+    "width": 410,
+    "height": 410,
+    "illustrative": true
+  },
+  {
+    "src": "assets/gallery/09-tat-sitwon.webp",
+    "category": "patisri",
+    "alt": "Tat sitwon ak krèm",
+    "width": 410,
+    "height": 410,
+    "illustrative": true
+  },
+  {
+    "src": "assets/gallery/10-gato-zanana.webp",
+    "category": "gato",
+    "alt": "Gato zanana ak tranch zanana sou tèt li",
+    "width": 410,
+    "height": 410,
+    "illustrative": true
+  },
+  {
+    "src": "assets/gallery/11-ti-gato-kokoye.webp",
+    "category": "patisri",
+    "alt": "Ti gato kokoye sou yon plato",
+    "width": 410,
+    "height": 410,
+    "illustrative": true
+  },
+  {
+    "src": "assets/gallery/12-gato-frez-vaniy.webp",
+    "category": "gato",
+    "alt": "Gato vaniy ak frèz",
+    "width": 410,
+    "height": 410,
+    "illustrative": true
+  },
+  {
+    "src": "assets/gallery/13-pate-gwayav.webp",
+    "category": "patisri",
+    "alt": "Paté feyte ak gwayav",
+    "width": 410,
+    "height": 410,
+    "illustrative": true
+  },
+  {
+    "src": "assets/gallery/14-pen-chokola.webp",
+    "category": "pen",
+    "alt": "Vienwazri ak chokola",
+    "width": 410,
+    "height": 410,
+    "illustrative": true
+  },
+  {
+    "src": "assets/gallery/15-kasav.webp",
+    "category": "pen",
+    "alt": "Kasav nan papye mawon",
+    "width": 410,
+    "height": 410,
+    "illustrative": true
+  },
+  {
+    "src": "assets/gallery/16-baget-grenn.webp",
+    "category": "pen",
+    "alt": "Pen bagèt ak grenn sou kwout li",
+    "width": 410,
+    "height": 410,
+    "illustrative": true
+  },
+  {
+    "src": "assets/gallery/17-biskwit-chokola.webp",
+    "category": "patisri",
+    "alt": "Gwo biskwit ak pepit chokola",
+    "width": 410,
+    "height": 410,
+    "illustrative": true
+  },
+  {
+    "src": "assets/gallery/18-pate-sale.webp",
+    "category": "patisri",
+    "alt": "Ti paté sale sou yon plato",
+    "width": 410,
+    "height": 410,
+    "illustrative": true
+  }
+]
